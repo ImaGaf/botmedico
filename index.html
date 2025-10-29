@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <title>Agente Médico - Diagnóstico Inteligente</title>
+</head>
+
+<body>
+
+  
+  <div class="container">
+    <h1>🩺 Agente Médico</h1>
+    <p class="subtitle">Selecciona los síntomas del paciente y obtén un diagnóstico estimado</p>
+    <div class="symptoms" id="symptom-list"></div>
+    <button onclick="mostrarDiagnostico()">Ver diagnóstico</button>
+  </div>
+
+  <div>
+    <img class="doctorimg" src="./assets/imagen_2025-10-28_224506153-removebg-preview.png" alt="">
+  </div>
+
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h2>Diagnóstico</h2>
+      <p id="resultado"></p>
+      <button onclick="cerrarPopup()">Cerrar</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
